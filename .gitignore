@@ -1,0 +1,24 @@
+
+/GameHub-Admin/
+/gamehub-admin/
+/admin/
+/administracao/
+/admin-private/
+/private/
+/server/private/
+
+# Credenciais e configuração local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/secrets/
+/credentials.json
+
+# Dependências e arquivos locais
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
