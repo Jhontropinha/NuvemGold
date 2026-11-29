@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,30 +12,56 @@
   <script src="../js/shared.js" defer></script>
   <script src="../js/main.js" defer></script>
 </head>
+
 <body>
   <header class="topbar">
     <div class="gradient-line"></div>
     <nav class="navigation" aria-label="Navegação principal">
       <a class="brand" href="index.html"><img src="../assets/logo.svg" alt=""><span>Nuvem<span>Gold</span></span></a>
-      <button id="menu" class="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <button id="menu" class="menu" type="button" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="nav-links">☰</button>
       <div id="nav-links" class="nav-links">
         <a href="index.html">Home</a><a href="#pc">Computador</a><a href="sobre.html">Sobre Nós</a>
-        <button type="button" id="search-toggle" class="icon-button" aria-label="Pesquisar" aria-expanded="false" aria-controls="search-box"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
+        <button type="button" id="search-toggle" class="icon-button" aria-label="Pesquisar" aria-expanded="false"
+          aria-controls="search-box"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" aria-hidden="true">
+            <circle cx="10" cy="10" r="6" />
+            <path d="m15 15 6 6" />
+          </svg></button>
       </div>
     </nav>
-    <div id="search-box" class="search-box" hidden><label for="search">Pesquisar no catálogo</label><input id="search" type="search" placeholder="Nome do jogo" autocomplete="off"></div>
+    <div id="search-box" class="search-box" hidden><label for="search">Pesquisar no catálogo</label><input id="search"
+        type="search" placeholder="Nome do jogo" autocomplete="off"></div>
   </header>
   <main>
     <section class="welcome" id="inicio">
-      <div class="welcome-copy"><h1>Bem-vindo!</h1><p>Encontre aqui os jogos que deseja jogar!</p></div>
+      <div class="welcome-copy">
+        <h1>Bem-vindo!</h1>
+        <p>Encontre aqui os jogos que deseja jogar!</p>
+      </div>
       <div class="slideshow" aria-label="Jogos em destaque" aria-roledescription="carrossel">
-        <a class="slide-art" id="slide-art" href="#pc"></a><div class="slide-dots" id="slide-dots"></div><button id="pause" type="button" class="pause" aria-label="Pausar carrossel">Ⅱ</button>
+        <a class="slide-art" id="slide-art" href="#pc"></a>
+        <div class="slide-dots" id="slide-dots"></div><button id="pause" type="button" class="pause"
+          aria-label="Pausar carrossel">Ⅱ</button>
       </div>
     </section>
-    <section class="station" id="pc"><header class="station-title"><p>WINDOWS</p><h2>JOGOS DE PC</h2><span id="game-count" class="catalog-count" aria-live="polite"></span></header><div class="card-grid" id="games"></div><div class="more-wrap"><button id="more" class="action" type="button" hidden>Carregar mais jogos</button></div><p id="empty" class="empty" hidden>Nenhum resultado encontrado.</p></section>
+    <section class="station" id="pc">
+      <header class="station-title">
+        <p>WINDOWS</p>
+        <h2>JOGOS DE PC</h2><span id="game-count" class="catalog-count" aria-live="polite"></span>
+      </header>
+      <div class="card-grid" id="games"></div>
+      <div class="more-wrap"><button id="more" class="action" type="button" hidden>Carregar mais jogos</button></div>
+      <p id="empty" class="empty" hidden>Nenhum resultado encontrado.</p>
+    </section>
     <noscript>Ative o JavaScript para visualizar o catálogo.</noscript>
   </main>
-  <footer id="sobre"><p>NuvemGold — Catálogo independente de jogos para PC.</p><small>Catálogo independente. Downloads diretos somente quando disponíveis em fontes autorizadas. <a href="sobre.html">Saiba mais.</a></small></footer>
-  <button id="theme" class="theme-switch" type="button" aria-label="Alternar tema claro e escuro" aria-pressed="false"><span aria-hidden="true">☀</span><span aria-hidden="true">☾</span></button>
+  <footer id="sobre">
+    <p>NuvemGold — Catálogo independente de jogos para PC.</p><small>Catálogo independente. Downloads diretos somente
+      quando disponíveis em fontes autorizadas. <a href="sobre.html">Saiba mais.</a></small>
+  </footer>
+  <button id="theme" class="theme-switch" type="button" aria-label="Alternar tema claro e escuro"
+    aria-pressed="false"><span aria-hidden="true">☀</span><span aria-hidden="true">☾</span></button>
 </body>
+
 </html>
