@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.webp" alt="Logo NuvemGold" width="250">
+</p>
+
 # NuvemGold
 
 O **NuvemGold** é uma plataforma independente dedicada a jogos de PC, desenvolvida com o objetivo de proporcionar uma experiência simples, moderna e intuitiva para a comunidade gamer.
